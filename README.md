@@ -1,6 +1,6 @@
 # Swati Sahoo
 
-Senior product manager in Bengaluru, working on UPI, QR and transit payments at ISG. I have 14+ years of experience across payments, banking and other regulated industries.
+Senior product manager in Bengaluru, working on UPI, QR and transit payments at ISG. I have worked across payments, banking, telecom, health insurance and retail.
 
 ## Selected work
 
